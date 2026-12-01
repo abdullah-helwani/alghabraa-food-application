@@ -1,0 +1,6 @@
+{
+  "name": "alghabraa food",
+  "description": "Offline-first delivery route optimizer, client order scheduler, custom pricing, inventory, and profit tracker for Al Ghabra Food.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
